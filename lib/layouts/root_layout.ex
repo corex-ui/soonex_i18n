@@ -213,7 +213,7 @@ defmodule SoonexI18n.RootLayout do
         />
 
         <%= if Mix.env() == :dev do %>
-          {HTML.raw(Tableau.live_reload(assigns))}
+          {HTML.raw(apply(TableauDevServer, :live_reload, [assigns]))}
         <% end %>
       </body>
     </html>

@@ -43,7 +43,7 @@ defmodule SoonexI18n.HomePage.Showcase do
             <.clipboard
               id="soonex-preview-copy"
               class="clipboard ui-accent ui-size-sm ui-width-fit mt-6"
-              trigger_aria_label={~t"Copy"}
+              trigger_aria_label={~t"Copy build command"}
               input_aria_label={~t"Text to copy"}
               value="mix corex.design.build"
               dir={Locale.dir(Locale.current())}
