@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- Update `corex`, `corex_design`, and `corex_mcp` to 0.2.4. That also pulls Phoenix 1.8.17, LiveView 1.2.15, Bandit 1.15.0, `plug_crypto` 2.2.1, and Decimal 3.2.0, which cover the security fixes in the Corex 0.2.4 notes.
+
 ## 0.3.0
 
 - Port the Soonex 0.3.0 redesign: editorial home page (photo hero with countdown, live preview, capabilities grid, workflow tabs, proof section, journal cards, FAQ, closing waitlist band), Unsplash photography, official JavaScript and Tableau logos, and Corex Design as the only styling layer (four themes with light and dark modes).
