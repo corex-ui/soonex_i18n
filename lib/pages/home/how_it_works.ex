@@ -43,7 +43,7 @@ defmodule SoonexI18n.HomePage.HowItWorks do
             <.clipboard
               id={"soonex-how-copy-#{item.meta.id}"}
               class="clipboard ui-accent ui-size-sm ui-width-fit"
-              trigger_aria_label={~t"Copy"}
+              trigger_aria_label={~t"Copy #{label = item.meta.command_label}"}
               input_aria_label={~t"Text to copy"}
               value={item.meta.command}
               dir={SoonexI18n.Locale.dir(SoonexI18n.Locale.current())}
